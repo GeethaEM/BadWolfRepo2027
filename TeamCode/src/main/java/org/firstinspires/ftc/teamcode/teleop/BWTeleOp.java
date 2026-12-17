@@ -2,12 +2,13 @@ package org.firstinspires.ftc.teamcode.teleop;
 
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
+import org.firstinspires.ftc.teamcode.subsystems.Drive;
 
 @TeleOp(name="Strafer Drive")
-public class StraferDriveOpMode extends OpMode {
+public class BWTeleOp extends OpMode {
 
     final double strafeAdjust = 1.0;  //change this parameter to counteract imperfect strafing
-    Drive motors= new Drive(strafeAdjust);
+    Drive motors = new Drive(strafeAdjust);
 
     @Override
     public void init(){
