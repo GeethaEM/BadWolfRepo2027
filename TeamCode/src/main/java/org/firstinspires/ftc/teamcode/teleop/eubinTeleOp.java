@@ -64,10 +64,10 @@ public class eubinTeleOp extends OpMode {
         double frontRightPower = (y - x - rx) / denominator;
         double backRightPower = (y + x - rx) / denominator;
 
-        frontLeftMotor.setPower(frontLeftPower);
-        backLeftMotor.setPower(backLeftPower);
-        frontRightMotor.setPower(frontRightPower);
-        backRightMotor.setPower(backRightPower);
+        FLMotor.setPower(frontLeftPower);
+        BLMotor.setPower(backLeftPower);
+        FRMotor.setPower(frontRightPower);
+        BRMotor.setPower(backRightPower);
     }
 
     public void stop() {
